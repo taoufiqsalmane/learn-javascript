@@ -13,3 +13,6 @@ let experience = ["CEO at Scrimba", "Frontend developer at Xeneta", "People coun
 // Frontend developer at Xeneta
 // People counter for Norstat
 // CEO at Scrimba
+console.log(featuredPosts[1])
+console.log(featuredPosts[2])
+console.log(featuredPosts[0])

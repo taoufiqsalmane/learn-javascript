@@ -9,3 +9,8 @@ let featuredPosts = [
 // Create an array that lists your i.e. experience, education, licenses, skills or similar
 // The items of the array should be strings
 
+let devSkils = [
+    "Python developer",
+    "Intermediate Frontend developer",
+    "Beginner data analyst"
+]

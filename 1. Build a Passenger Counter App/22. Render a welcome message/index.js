@@ -4,3 +4,7 @@
 // and the greeting we want to render on the page
 
 // Render the welcome message using welcomeEl.innerText
+let welcomeEL = document.getElementById("welcome-el")
+let name = "Salmane"
+let greeting = "Welcome back, "
+welcomeEL.innerText = greeting + name

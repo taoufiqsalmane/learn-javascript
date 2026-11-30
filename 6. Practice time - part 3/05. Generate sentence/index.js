@@ -9,5 +9,17 @@
 
 // Use both a for loop and a template string to solve the challenge
 function generateSentence(desc, arr) {
-    
+    let string = `The ${arr.length} ${desc} are `
+    const lastIndex = arr.length - 1
+    for (let i = 0; i < arr.length; i++) {
+        if (i === lastIndex) {
+            string += arr[i]
+        } else {
+            string += arr[i] + ", "
+        }
+    } 
+    return string
 }
+
+const sentence = generateSentence("highest mountains", ["Mount Everest", "K2"])
+console.log(sentence)

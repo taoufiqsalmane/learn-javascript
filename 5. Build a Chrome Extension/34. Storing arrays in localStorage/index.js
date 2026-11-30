@@ -1,5 +1,8 @@
-let myLeads = ["www.awesomelead.com"]
+let myLeads = `["www.awesomelead.com"]`
 
+myLeads = JSON.parse(myLeads)
+myLeads.push("hello.com")
+console.log(myLeads)
 
 
 const inputEl = document.getElementById("input-el")
